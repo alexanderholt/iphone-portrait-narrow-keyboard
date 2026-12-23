@@ -1,0 +1,504 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		23A4264EEE5DEB7314258C88 /* KeyboardGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D118D34B15B972A61F2B19 /* KeyboardGeometry.swift */; };
+		9BABEA137D2EE210D118BE00 /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C297758065E95893D1573F2 /* KeyboardViewController.swift */; };
+		B9CBF2373C3873DF8DF21480 /* KeyboardLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90CBDDDD57AD224D0D60F638 /* KeyboardLayout.swift */; };
+		BD2F096CC840751B0BC71709 /* KeyCap.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD69C3B14D3F100542730E0D /* KeyCap.swift */; };
+		CD5EA4EF34276323A4AEC1FC /* CenteredKeyboardExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1AF014152D860B55A1B91928 /* CenteredKeyboardExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DF87C0FCF91A8B6C7ACF5F9A /* CenteredKeyboardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121E3D699F6918C6CF3A18A9 /* CenteredKeyboardApp.swift */; };
+		EFC522CDD8B4A4D3A934C428 /* TypingRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA46EC15DEA55270140D0951 /* TypingRules.swift */; };
+		F33072FFECA71736FC0A8214 /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B192B730F8A8B840EB2B31 /* KeyboardView.swift */; };
+		F67AB842FD162064EA7B0FAE /* WidthBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 833C18ACC8B7F50F738F35D1 /* WidthBar.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		17CCF1FF9467AF9A25617D8F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8B5161ED4E34C5FBAF08D224 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A0A7050483F6382F46485E41;
+			remoteInfo = CenteredKeyboardExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A94FCE59BC4544D59B4E2BAF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CD5EA4EF34276323A4AEC1FC /* CenteredKeyboardExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		121E3D699F6918C6CF3A18A9 /* CenteredKeyboardApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CenteredKeyboardApp.swift; sourceTree = "<group>"; };
+		174600AD7189920909E70C12 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1AF014152D860B55A1B91928 /* CenteredKeyboardExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CenteredKeyboardExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		30B192B730F8A8B840EB2B31 /* KeyboardView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardView.swift; sourceTree = "<group>"; };
+		42D118D34B15B972A61F2B19 /* KeyboardGeometry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardGeometry.swift; sourceTree = "<group>"; };
+		4C297758065E95893D1573F2 /* KeyboardViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardViewController.swift; sourceTree = "<group>"; };
+		833C18ACC8B7F50F738F35D1 /* WidthBar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WidthBar.swift; sourceTree = "<group>"; };
+		90CBDDDD57AD224D0D60F638 /* KeyboardLayout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardLayout.swift; sourceTree = "<group>"; };
+		BA46EC15DEA55270140D0951 /* TypingRules.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TypingRules.swift; sourceTree = "<group>"; };
+		BD69C3B14D3F100542730E0D /* KeyCap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyCap.swift; sourceTree = "<group>"; };
+		CA4E47A1FE56A449666BAE3C /* CenteredKeyboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CenteredKeyboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CF4537314D87B7B87D8BE5AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EB87948C2447BD831F684285 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		04E76E79000005CE7F39ABE4 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				42D118D34B15B972A61F2B19 /* KeyboardGeometry.swift */,
+				90CBDDDD57AD224D0D60F638 /* KeyboardLayout.swift */,
+				BA46EC15DEA55270140D0951 /* TypingRules.swift */,
+			);
+			name = Core;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		086EAB38AC250B564EDF16F0 /* Keyboard */ = {
+			isa = PBXGroup;
+			children = (
+				174600AD7189920909E70C12 /* Info.plist */,
+				BD69C3B14D3F100542730E0D /* KeyCap.swift */,
+				30B192B730F8A8B840EB2B31 /* KeyboardView.swift */,
+				4C297758065E95893D1573F2 /* KeyboardViewController.swift */,
+				833C18ACC8B7F50F738F35D1 /* WidthBar.swift */,
+			);
+			name = Keyboard;
+			path = Keyboard;
+			sourceTree = "<group>";
+		};
+		4CBBDB3025D5713F02F72CF8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C4A9C6B37F3208868703C0B9 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		751F387F2CC1EAF517048F1A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				121E3D699F6918C6CF3A18A9 /* CenteredKeyboardApp.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		7D2543995940040A95CEF498 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CA4E47A1FE56A449666BAE3C /* CenteredKeyboard.app */,
+				1AF014152D860B55A1B91928 /* CenteredKeyboardExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C4A9C6B37F3208868703C0B9 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		CEF61B39B23CC951098C5514 = {
+			isa = PBXGroup;
+			children = (
+				7D2543995940040A95CEF498 /* Products */,
+				4CBBDB3025D5713F02F72CF8 /* Frameworks */,
+				751F387F2CC1EAF517048F1A /* App */,
+				086EAB38AC250B564EDF16F0 /* Keyboard */,
+				04E76E79000005CE7F39ABE4 /* Core */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		76DB6841D6063228CAFB1004 /* CenteredKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 47DB293ED33FA75FA32D133C /* Build configuration list for PBXNativeTarget "CenteredKeyboard" */;
+			buildPhases = (
+				159C55BA116FA6138A2C6032 /* Sources */,
+				EB87948C2447BD831F684285 /* Frameworks */,
+				ED086A93B3FDBD6FB9698D0A /* Resources */,
+				A94FCE59BC4544D59B4E2BAF /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				745BEB4B7F1A7E99735EF110 /* PBXTargetDependency */,
+			);
+			name = CenteredKeyboard;
+			productName = CenteredKeyboard;
+			productReference = CA4E47A1FE56A449666BAE3C /* CenteredKeyboard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A0A7050483F6382F46485E41 /* CenteredKeyboardExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 12613323A9BC48DDD31415B8 /* Build configuration list for PBXNativeTarget "CenteredKeyboardExtension" */;
+			buildPhases = (
+				12A71050B0CB58DFE20D05C2 /* Sources */,
+				CF4537314D87B7B87D8BE5AA /* Frameworks */,
+				598BBB07EF8048EB07A64605 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CenteredKeyboardExtension;
+			productName = CenteredKeyboardExtension;
+			productReference = 1AF014152D860B55A1B91928 /* CenteredKeyboardExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8B5161ED4E34C5FBAF08D224 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 1740C2F8B6A9EBA3F33BB107 /* Build configuration list for PBXProject "CenteredKeyboard" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CEF61B39B23CC951098C5514;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 7D2543995940040A95CEF498 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				76DB6841D6063228CAFB1004 /* CenteredKeyboard */,
+				A0A7050483F6382F46485E41 /* CenteredKeyboardExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		598BBB07EF8048EB07A64605 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED086A93B3FDBD6FB9698D0A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		12A71050B0CB58DFE20D05C2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD2F096CC840751B0BC71709 /* KeyCap.swift in Sources */,
+				F33072FFECA71736FC0A8214 /* KeyboardView.swift in Sources */,
+				9BABEA137D2EE210D118BE00 /* KeyboardViewController.swift in Sources */,
+				F67AB842FD162064EA7B0FAE /* WidthBar.swift in Sources */,
+				23A4264EEE5DEB7314258C88 /* KeyboardGeometry.swift in Sources */,
+				B9CBF2373C3873DF8DF21480 /* KeyboardLayout.swift in Sources */,
+				EFC522CDD8B4A4D3A934C428 /* TypingRules.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		159C55BA116FA6138A2C6032 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF87C0FCF91A8B6C7ACF5F9A /* CenteredKeyboardApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		745BEB4B7F1A7E99735EF110 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CenteredKeyboardExtension;
+			target = A0A7050483F6382F46485E41 /* CenteredKeyboardExtension */;
+			targetProxy = 17CCF1FF9467AF9A25617D8F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		440255A1337747A53ADC8215 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Keyboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Centered;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.centeredkeyboard.zx8b1dou.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		54ADEAEC738428FE1561B462 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Centered;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.centeredkeyboard.zx8b1dou;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		67FFBC787F0553E7062D5A98 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Keyboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Centered;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.centeredkeyboard.zx8b1dou.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		833733450566C6742812B4B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Centered;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.centeredkeyboard.zx8b1dou;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C915C5FEA2C07359391A61EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DB6C75326CB26D68601F367B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		12613323A9BC48DDD31415B8 /* Build configuration list for PBXNativeTarget "CenteredKeyboardExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				440255A1337747A53ADC8215 /* Release */,
+				67FFBC787F0553E7062D5A98 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1740C2F8B6A9EBA3F33BB107 /* Build configuration list for PBXProject "CenteredKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB6C75326CB26D68601F367B /* Debug */,
+				C915C5FEA2C07359391A61EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		47DB293ED33FA75FA32D133C /* Build configuration list for PBXNativeTarget "CenteredKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				833733450566C6742812B4B2 /* Release */,
+				54ADEAEC738428FE1561B462 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8B5161ED4E34C5FBAF08D224 /* Project object */;
+}
